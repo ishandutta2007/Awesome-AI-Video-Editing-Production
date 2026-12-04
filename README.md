@@ -60,6 +60,7 @@ A comparison of leading hosted AI video suites, sorted in descending order by co
 | **[Kapwing](https://www.kapwing.com/)** | ~$50M–$100M Valuation / ~$10M ARR | Browser-based collaborative editor for fast cuts, smart captions, repurposing, and multi-user workspace editing. | $16/seat/mo ($24/mo billed monthly) | Free forever: 720p export cap, watermark on exports, 4 min max per video, 30 min total export time/mo, 10 lifetime AI credits |
 | **[WeVideo](https://www.wevideo.com/)** | Private Equity Owned / ~$4M+ ARR | Cloud video platform for education and enterprise teams with collaborative editing and classroom tools. | $20/mo ($28/mo billed monthly) | 7-day free trial (Creator/Instructor features; legacy free plan limited to 5 min/mo publish time, 1GB storage, watermark) |
 | **[FlexClip](https://www.flexclip.com/)** | Bootstrapped / Private (PearlMountain) | Cloud video maker with stock assets, animated templates, and AI-assisted creation for marketing clips. | $11.99/mo ($19.99/mo billed monthly) | Free forever: 720p export cap, FlexClip intro watermark branding, max 10 min video length, 12 saved projects limit |
+| **[VibeRoll](https://viberoll.richexplorer.com/)** | Indie / bootstrapped (founder-led) | Desktop AI editor that turns a raw talking-head recording into a 9:16 reel with word-synced captions, b-roll, zoom-ins and effects, light correction and trimmed pauses; processing stays on your computer. | $29 one-time (lifetime licence) | 7-day free trial (full app, email only, no card) |
 
 ---
 
